@@ -23,6 +23,9 @@ data/
 *.pth
 *.ckpt
 
+# Local reports and handouts
+*.pdf
+
 # Logs and Python/Jupyter files
 logs/
 *.log

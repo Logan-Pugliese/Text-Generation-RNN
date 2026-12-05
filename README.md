@@ -17,13 +17,7 @@ We utilize **Long Short-Term Memory (LSTM) networks** for recurrent layers inste
 - **Performance Metrics & Visualization**: Evaluates accuracy, similarity scores, and generates 2D word embeddings with t-SNE.
 
 ## Repository Structure
-├── DAT494_Lab4.pdf                # Lab instructions
-
 ├── DAT494_Lab4_Template.ipynb     # Jupyter Notebook for implementation
-
-├── war_and_peace.txt              # War and Peace text dataset
-
-├── shakespeare.txt                # Shakespeare text dataset
 
 ├── README.md                      # Project documentation
 
@@ -68,8 +62,9 @@ pip install numpy pandas matplotlib torch torchvision seaborn scikit-learn
 
 ## Local data
 
-Keep project data and generated files in `data/`. This folder is ignored by
-Git. Do not commit or publish these files.
+Keep project data and generated files in `data/`, which Git ignores. The lab
+handout and datasets (`war_and_peace.txt` and `shakespeare.txt`) are kept locally
+and are not published.
 
 ## Contributors
 
