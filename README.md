@@ -66,6 +66,11 @@ pip install numpy pandas matplotlib torch torchvision seaborn scikit-learn
 - Expanding datasets for more diverse text classification.
 - Implementing additional RNN architectures like Transformers for comparison.
 
+## Local data
+
+Keep project data and generated files in `data/`. This folder is ignored by
+Git. Do not commit or publish these files.
+
 ## Contributors
 
-- **Logan Pugliese** - [180897679+Logan-Pugliese@users.noreply.github.com](mailto:180897679+Logan-Pugliese@users.noreply.github.com)
+- [GitHub profile](https://github.com/Logan-Pugliese)
