@@ -62,9 +62,10 @@ pip install numpy pandas matplotlib torch torchvision seaborn scikit-learn
 
 ## Local data
 
-Keep project data and generated files in `data/`, which Git ignores. The lab
-handout and datasets (`war_and_peace.txt` and `shakespeare.txt`) are kept locally
-and are not published.
+Keep project data and generated files in `data/`, which Git ignores. Before
+running the notebook from the repository root, place the public-domain books at
+`data/war_and_peace.txt` and `data/shakespeare.txt`. Keep the books and lab
+handout local; do not commit them to this repository.
 
 ## Contributors
 
